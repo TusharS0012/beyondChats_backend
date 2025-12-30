@@ -120,8 +120,6 @@ Hybrid search (BM25 + vector search)
 
 Re-ranking using cross-encoders
 
-Response source citations
-
 Caching frequent queries
 
 Multi-tenant knowledge bases
